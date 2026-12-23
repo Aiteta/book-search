@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "SYNTH0001",
+      "volumeInfo": {
+        "title": "Klara and the Sun",
+        "subtitle": "A novel",
+        "authors": ["Kazuo Ishiguro"],
+        "publisher": "Example Publisher",
+        "publishedDate": "2021-03-02",
+        "pageCount": 303,
+        "categories": ["Fiction"],
+        "language": "en",
+        "infoLink": "https://books.google.com/books?id=SYNTH0001",
+        "industryIdentifiers": [
+          {"type": "ISBN_13", "identifier": "9780593318171"},
+          {"type": "ISBN_10", "identifier": "059331817X"}
+        ],
+        "imageLinks": {"thumbnail": "http://books.google.com/books/content?id=SYNTH0001&printsec=frontcover&img=1&zoom=1"}
+      }
+    },
+    {
+      "id": "SYNTH0002",
+      "volumeInfo": {
+        "title": "Klara and the Sun (Study Guide)",
+        "authors": ["Someone Else"],
+        "publishedDate": "2022",
+        "language": "en"
+      }
+    }
+  ]
+}

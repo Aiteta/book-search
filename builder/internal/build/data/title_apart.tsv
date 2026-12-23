@@ -1,0 +1,21 @@
+# Round 5: small records that title_merge2 must not join to the famous book of the same title.
+# small record	book	why; source
+OL24143668W	OL1168083W	Xavier Coste's comic after Orwell's 1984 (Sarbacane, 2021); source: leclaireur.fnac.com/article/59524
+OL26389043W	OL102749W	Moby Dick, comic by Jean Rouaud and Denis Deprez (Casterman, 2007); source: critiqueslibres.com/i.php/vcrit/20125
+OL20563299W	OL258758W	The Merchant of Venice retold for children by Edith Nesbit (Beautiful Stories from Shakespeare), 1 of 2 editions; source: gutenberg.org/ebooks/1430
+# Other books of a series, and a book about a book, that joined in the trial fin2 (integrated2/CHECK-records.md, problems 1 and 2). A key may be an ark of the French national library.
+# "*" = joins no book by its title: kept from one volume of the series, such a record would join another one.
+OL15969358W	*	Rainbow Fish: Finders Keepers, a Festival Reader with its own story; source: qbd.com.au/festival-readers-rainbow-fish-finders-keepers/marcus-pfister/9780694525867
+OL37538349W	*	Rainbow Fish: The Dangerous Deep (Leslie Goldman), a Festival Reader with its own story; source: blackwells.co.uk/bookshop/product/9780606244220
+OL35713028W	*	Avatar, the Last Airbender: holds The Dawn of Yangchen, The Legacy of Yangchen and two sets, not The Shadow of Kyoshi; source: en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_(franchise)
+OL28026572W	*	Jaroslav Pelikan, The Idea of the University: A Reexamination (Yale, 1992), a book about Newman's; source: en.wikipedia.org/wiki/Jaroslav_Pelikan
+OL5885077W	*	Mediator: holds Ninth Key, the second book, beside one edition of Shadowland; source: goodreads.com/series/41667-the-mediator
+OL26531328W	*	Mediator: Shadowland and Ninth Key in one volume; source: goodreads.com/series/41667-the-mediator
+OL37584867W	*	Middle School: Million-Dollar Mess Down Under, not Dog's Best Friend; source: overdrive.com/series/middle-school
+OL39175980W	*	Middle School: Get Me Out of Here! and Big Fat Liar, books 2 and 3, not Dog's Best Friend (8); source: overdrive.com/series/middle-school
+OL36515627W	*	The MacGregors: Daniel & Ian, not Robert & Cybil; source: librarything.com/work/40278
+OL27290674W	*	Romance Treasury: Web of Silver, The Voice in the Thunder, Carnival Coast, three other novels; source: fantasticfiction.com/s/rebecca-stratton/web-of-silver-voice-in-thunder-carnival-coast.htm
+OL34930583W	*	Demon Slayer: One-Winged Butterfly, a novel, not volume 10 of the manga; source: simonandschuster.com/books/Demon-Slayer-Kimetsu-no-Yaiba-One-Winged-Butterfly/Aya-Yajima/Demon-Slayer-Kimetsu-no-Yaiba-Novels/9781974732531
+OL45393906W	*	Demon Slayer: volume 14 of the manga; it joined volume 10, then volume 9; source: the edition record (Viz Media, 9781974711147) and en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba
+ark:/12148/cb47544116r	*	Spy x Family: Portrait de famille (Kurokawa, 2024), a novel, not The Official Coloring Book; source: export.side.fr/en/9791042015046-roman-spy-x-family-portrait-de-famille, viz.com/manga-books/activity-book/spy-x-family-the-official-coloring-book/product/8034
+OL24845141W	*	Op-Center 2, Image virtuelle (Mirror Image), not the first book; source: en.wikipedia.org/wiki/Tom_Clancy%27s_Op-Center:_Mirror_Image

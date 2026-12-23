@@ -1,0 +1,237 @@
+shelf	genre	form	in_round2_tier1
+Literary Fiction	Literary Fiction	fiction	Literary Fiction
+Literary Fiction	Contemporary Fiction	fiction	Literary Fiction
+Literary Fiction	Classics	fiction	Literary Fiction
+Literary Fiction	Coming-of-Age	fiction	Literary Fiction
+Literary Fiction	Family Saga	fiction	Literary Fiction
+Literary Fiction	Women's Fiction	fiction	Literary Fiction
+Literary Fiction	Feminist Fiction	fiction	Literary Fiction
+Literary Fiction	LGBTQ+ Fiction	fiction	Literary Fiction
+Literary Fiction	Magical Realism	fiction	Literary Fiction
+Literary Fiction	Philosophical Fiction	fiction	Literary Fiction
+Literary Fiction	Political Fiction	fiction	Literary Fiction
+Literary Fiction	Satire	fiction	Literary Fiction
+Literary Fiction	Experimental Fiction	fiction	Literary Fiction
+Literary Fiction	Epistolary Fiction	fiction	Literary Fiction
+Literary Fiction	Autofiction	fiction	Literary Fiction
+Literary Fiction	Campus Novel	fiction	Literary Fiction
+Literary Fiction	War Fiction	fiction	Literary Fiction
+Literary Fiction	Sea Fiction	fiction	Literary Fiction
+Literary Fiction	Gothic Fiction	fiction	Literary Fiction
+Literary Fiction	Religious Fiction	fiction	Literary Fiction
+Literary Fiction	Urban Fiction	fiction	Literary Fiction
+Literary Fiction	Novellas	fiction	Literary Fiction
+Literary Fiction	Sports Fiction	fiction	Literary Fiction
+Mystery & Thriller	Mystery	fiction	Mystery & Crime
+Mystery & Thriller	Cozy Mystery	fiction	Mystery & Crime
+Mystery & Thriller	Detective Fiction	fiction	Mystery & Crime
+Mystery & Thriller	Police Procedural	fiction	Mystery & Crime
+Mystery & Thriller	Hard-Boiled & Noir	fiction	Mystery & Crime
+Mystery & Thriller	Amateur Sleuth	fiction	Mystery & Crime
+Mystery & Thriller	Historical Mystery	fiction	Mystery & Crime
+Mystery & Thriller	Crime Fiction	fiction	Mystery & Crime
+Mystery & Thriller	Heist & Caper	fiction	Mystery & Crime
+Mystery & Thriller	Thriller	fiction	Thriller & Suspense
+Mystery & Thriller	Psychological Thriller	fiction	Thriller & Suspense
+Mystery & Thriller	Domestic Thriller	fiction	Thriller & Suspense
+Mystery & Thriller	Spy & Espionage	fiction	Thriller & Suspense
+Mystery & Thriller	Legal Thriller	fiction	Thriller & Suspense
+Mystery & Thriller	Medical Thriller	fiction	Thriller & Suspense
+Mystery & Thriller	Political Thriller	fiction	Thriller & Suspense
+Mystery & Thriller	Techno-Thriller	fiction	Thriller & Suspense
+Mystery & Thriller	Action & Adventure	fiction	Thriller & Suspense
+Romance	Romance	fiction	Romance
+Romance	Contemporary Romance	fiction	Romance
+Romance	Historical Romance	fiction	Romance
+Romance	Regency Romance	fiction	Romance
+Romance	Romantic Comedy	fiction	Romance
+Romance	Romantic Suspense	fiction	Romance
+Romance	Paranormal Romance	fiction	Romance
+Romance	Romantasy	fiction	Romance
+Romance	LGBTQ+ Romance	fiction	Romance
+Romance	Inspirational Romance	fiction	Romance
+Romance	Erotica	fiction	Romance
+Romance	Dark Romance	fiction	Romance
+Science Fiction	Science Fiction	fiction	Science Fiction
+Science Fiction	Dystopian	fiction	Science Fiction
+Science Fiction	Post-Apocalyptic	fiction	Science Fiction
+Science Fiction	Space Opera	fiction	Science Fiction
+Science Fiction	Hard Science Fiction	fiction	Science Fiction
+Science Fiction	Cyberpunk	fiction	Science Fiction
+Science Fiction	Time Travel	fiction	Science Fiction
+Science Fiction	Alternate History	fiction	Science Fiction
+Science Fiction	Military Science Fiction	fiction	Science Fiction
+Science Fiction	First Contact & Aliens	fiction	Science Fiction
+Science Fiction	Climate Fiction	fiction	Science Fiction
+Science Fiction	Afrofuturism	fiction	Science Fiction
+Science Fiction	Steampunk	fiction	Science Fiction
+Science Fiction	Utopian Fiction	fiction	Science Fiction
+Science Fiction	LitRPG & GameLit	fiction	Science Fiction
+Fantasy	Fantasy	fiction	Fantasy
+Fantasy	Epic Fantasy	fiction	Fantasy
+Fantasy	Urban Fantasy	fiction	Fantasy
+Fantasy	Dark Fantasy	fiction	Fantasy
+Fantasy	Historical Fantasy	fiction	Fantasy
+Fantasy	Fairy Tale Retellings	fiction	Fantasy
+Fantasy	Mythic Retellings	fiction	Fantasy
+Fantasy	Sword & Sorcery	fiction	Fantasy
+Fantasy	Portal Fantasy	fiction	Fantasy
+Fantasy	Cozy Fantasy	fiction	Fantasy
+Fantasy	Arthurian	fiction	Fantasy
+Fantasy	Superheroes	fiction	Fantasy
+Fantasy	Magic & Wizards	fiction	Fantasy
+Horror	Horror	fiction	Horror
+Horror	Ghost Stories	fiction	Horror
+Horror	Supernatural	fiction	Horror
+Horror	Vampires	fiction	Horror
+Horror	Zombies	fiction	Horror
+Horror	Monsters & Werewolves	fiction	Horror
+Horror	Cosmic Horror	fiction	Horror
+Horror	Psychological Horror	fiction	Horror
+Horror	Folk Horror	fiction	Horror
+Horror	Weird Fiction	fiction	Horror
+Historical Fiction	Historical Fiction	fiction	Historical Fiction
+Historical Fiction	Biographical Fiction	fiction	Historical Fiction
+Historical Fiction	Ancient World Fiction	fiction	Historical Fiction
+Historical Fiction	Medieval Fiction	fiction	Historical Fiction
+Historical Fiction	World War II Fiction	fiction	Historical Fiction
+Historical Fiction	Westerns	fiction	Historical Fiction
+Humor	Humorous Fiction	fiction	Humor
+Humor	Parody	fiction	Humor
+Humor	Humor (Nonfiction)	nonfiction	Humor
+Short Stories	Short Story Collections	fiction	Short Stories
+Short Stories	Anthologies	fiction	Short Stories
+Short Stories	Flash Fiction	fiction	Short Stories
+Poetry & Plays	Poetry	either	Poetry
+Poetry & Plays	Epic Poetry	either	Poetry
+Poetry & Plays	Verse Novels	either	Poetry
+Poetry & Plays	Plays	either	Plays & Drama
+Poetry & Plays	Tragedy	either	Plays & Drama
+Poetry & Plays	Comedy (Plays)	either	Plays & Drama
+Poetry & Plays	Shakespeare	either	Plays & Drama
+Graphic Novels & Comics	Graphic Novels	either	Graphic Novels & Comics
+Graphic Novels & Comics	Manga	either	Graphic Novels & Comics
+Graphic Novels & Comics	Superhero Comics	either	Graphic Novels & Comics
+Graphic Novels & Comics	Graphic Memoir	either	Graphic Novels & Comics
+Graphic Novels & Comics	Bande dessinée	either	Graphic Novels & Comics
+Folklore & Mythology	Mythology	either	Folklore & Mythology
+Folklore & Mythology	Folklore	either	Folklore & Mythology
+Folklore & Mythology	Fairy Tales	either	Folklore & Mythology
+Folklore & Mythology	Fables & Legends	either	Folklore & Mythology
+Young Adult	YA Fiction	either	Young Adult
+Young Adult	YA Fantasy	either	Young Adult
+Young Adult	YA Science Fiction & Dystopian	either	Young Adult
+Young Adult	YA Romance	either	Young Adult
+Young Adult	YA Contemporary	either	Young Adult
+Young Adult	YA Nonfiction	either	Young Adult
+Children's	Picture Books	either	Children's
+Children's	Early Readers	either	Children's
+Children's	Middle Grade	either	Children's
+Children's	Children's Fantasy & Adventure	either	Children's
+Children's	Children's Nonfiction	either	Children's
+Children's	Stories in Rhyme	either	Children's
+Children's	Interactive Fiction	either	Children's
+Memoir & Biography	Memoir	nonfiction	Memoir & Biography
+Memoir & Biography	Autobiography	nonfiction	Memoir & Biography
+Memoir & Biography	Biography	nonfiction	Memoir & Biography
+Memoir & Biography	Letters & Diaries	nonfiction	Memoir & Biography
+Memoir & Biography	Political Memoir & Biography	nonfiction	Memoir & Biography
+Memoir & Biography	Literary Biography	nonfiction	Memoir & Biography
+Memoir & Biography	Entertainment & Music Biography	nonfiction	Memoir & Biography
+Memoir & Biography	Sports Biography	nonfiction	Memoir & Biography
+History	History	nonfiction	History
+History	Ancient History	nonfiction	History
+History	Medieval History	nonfiction	History
+History	Modern History	nonfiction	History
+History	Military History	nonfiction	History
+History	World War I	nonfiction	History
+History	World War II	nonfiction	History
+History	Holocaust	nonfiction	History
+History	American History	nonfiction	History
+History	British History	nonfiction	History
+History	French History	nonfiction	History
+History	European History	nonfiction	History
+History	Asian History	nonfiction	History
+History	African History	nonfiction	History
+History	Social History	nonfiction	History
+History	Women's History	nonfiction	History
+History	Black History	nonfiction	History
+History	History of Science & Ideas	nonfiction	History
+True Crime	True Crime	nonfiction	True Crime
+True Crime	Serial Killers	nonfiction	True Crime
+Science & Nature	Popular Science	nonfiction	Science & Nature
+Science & Nature	Physics & Cosmology	nonfiction	Science & Nature
+Science & Nature	Space & Astronomy	nonfiction	Science & Nature
+Science & Nature	Biology & Evolution	nonfiction	Science & Nature
+Science & Nature	Medicine & the Body	nonfiction	Science & Nature
+Science & Nature	Brain & Neuroscience	nonfiction	Science & Nature
+Science & Nature	Mathematics	nonfiction	Science & Nature
+Science & Nature	Technology & Computing	nonfiction	Science & Nature
+Science & Nature	Environment & Climate	nonfiction	Science & Nature
+Science & Nature	Nature Writing	nonfiction	Science & Nature
+Science & Nature	Animals	nonfiction	Science & Nature
+Science & Nature	Earth Sciences	nonfiction	Science & Nature
+Society & Politics	Politics	nonfiction	Society & Politics
+Society & Politics	Current Affairs	nonfiction	Society & Politics
+Society & Politics	Feminism & Gender	nonfiction	Society & Politics
+Society & Politics	Race & Ethnicity	nonfiction	Society & Politics
+Society & Politics	LGBTQ+ Studies	nonfiction	Society & Politics
+Society & Politics	Sociology	nonfiction	Society & Politics
+Society & Politics	Anthropology	nonfiction	Society & Politics
+Society & Politics	Law & Justice	nonfiction	Society & Politics
+Society & Politics	Education	nonfiction	Society & Politics
+Society & Politics	Immigration	nonfiction	Society & Politics
+Society & Politics	Class & Poverty	nonfiction	Society & Politics
+Society & Politics	Journalism & Media	nonfiction	Society & Politics
+Society & Politics	War & Conflict	nonfiction	Society & Politics
+Philosophy & Religion	Philosophy	nonfiction	Philosophy & Religion
+Philosophy & Religion	Ethics	nonfiction	Philosophy & Religion
+Philosophy & Religion	Religion	nonfiction	Philosophy & Religion
+Philosophy & Religion	Christianity	nonfiction	Philosophy & Religion
+Philosophy & Religion	Islam	nonfiction	Philosophy & Religion
+Philosophy & Religion	Judaism	nonfiction	Philosophy & Religion
+Philosophy & Religion	Buddhism & Eastern Religions	nonfiction	Philosophy & Religion
+Philosophy & Religion	Spirituality	nonfiction	Philosophy & Religion
+Psychology & Self-Help	Psychology	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Self-Help	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Relationships	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Parenting & Family	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Mental Health	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Productivity & Habits	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Mindfulness & Happiness	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Health & Fitness	nonfiction	Psychology & Self-Help
+Psychology & Self-Help	Diet & Nutrition	nonfiction	Psychology & Self-Help
+Business & Money	Business	nonfiction	Business & Money
+Business & Money	Economics	nonfiction	Business & Money
+Business & Money	Leadership & Management	nonfiction	Business & Money
+Business & Money	Entrepreneurship	nonfiction	Business & Money
+Business & Money	Personal Finance	nonfiction	Business & Money
+Business & Money	Marketing & Sales	nonfiction	Business & Money
+Business & Money	Careers & Work	nonfiction	Business & Money
+Travel & Adventure	Travel Writing	nonfiction	Travel & Adventure
+Travel & Adventure	Adventure & Exploration	nonfiction	Travel & Adventure
+Travel & Adventure	Outdoors	nonfiction	Travel & Adventure
+Travel & Adventure	Travel Guides	nonfiction	Travel & Adventure
+Food & Drink	Cookbooks	nonfiction	Food & Drink
+Food & Drink	Baking	nonfiction	Food & Drink
+Food & Drink	Food Writing	nonfiction	Food & Drink
+Food & Drink	Wine & Drinks	nonfiction	Food & Drink
+Arts & Culture	Art & Art History	nonfiction	Arts & Culture
+Arts & Culture	Photography	nonfiction	Arts & Culture
+Arts & Culture	Architecture & Design	nonfiction	Arts & Culture
+Arts & Culture	Music	nonfiction	Arts & Culture
+Arts & Culture	Film & TV	nonfiction	Arts & Culture
+Arts & Culture	Theatre & Performance	nonfiction	Arts & Culture
+Arts & Culture	Fashion & Beauty	nonfiction	Arts & Culture
+Arts & Culture	Language & Words	nonfiction	Arts & Culture
+Arts & Culture	Books & Writing	nonfiction	Arts & Culture
+Arts & Culture	Literary Criticism	nonfiction	Arts & Culture
+Arts & Culture	Essays	nonfiction	Essays
+Arts & Culture	Speeches	nonfiction	Essays
+Sports & Hobbies	Sports	nonfiction	Sports & Hobbies
+Sports & Hobbies	Games & Puzzles	nonfiction	Sports & Hobbies
+Sports & Hobbies	Crafts & Hobbies	nonfiction	Sports & Hobbies
+Sports & Hobbies	Gardening	nonfiction	Sports & Hobbies
+Sports & Hobbies	Pets	nonfiction	Sports & Hobbies
+Sports & Hobbies	Home & DIY	nonfiction	Sports & Hobbies
+Sports & Hobbies	Trivia & Curiosities	nonfiction	Sports & Hobbies

@@ -1,0 +1,41 @@
+# Fix round 3: per-work genre overrides for famous books whose subject tags mislead (first genre wrong).
+# ol_work	genres (comma, first = shown first)	why
+OL15202030W	Classics,Historical Fiction,Gothic Fiction	Notre-Dame de Paris: Poetry first from one subject
+OL4092686W	Historical Romance,Romance,Classics	These Old Shades: Short Story Collections, no Romance
+OL2465682W	Science Fiction,Fantasy,Horror,Spy & Espionage	The Atrocity Archives: World War II Fiction first
+OL50548W	Historical Fiction,Literary Fiction,Magical Realism	Beloved: Crime Fiction second
+OL2827199W	Literary Fiction,Action & Adventure,Philosophical Fiction	Life of Pi: Thriller
+OL17091839W	Science Fiction	The Martian: Fantasy
+OL2252098W	Science Fiction,Time Travel	Replay: Romantasy
+OL1230613W	Classics,Literary Fiction,Philosophical Fiction	L'étranger: Crime Fiction, Mystery
+OL3140822W	Classics,Coming-of-Age,Historical Fiction	To Kill a Mockingbird: Legal Thriller
+OL17112428W	Thriller,Literary Fiction	The Girl on the Train: Plays from the stage adaptation
+OL796465W	Literary Fiction,Religious Fiction,Philosophical Fiction	The Alchemist: Graphic Novels from the adaptation
+OL10263W	Classics,Fantasy,Philosophical Fiction	Le petit prince: Action & Adventure second
+OL13351631W	Literary Fiction,Philosophical Fiction	The Elegance of the Hedgehog: Fantasy borrowed from the author
+OL42401064W	Medicine & the Body,History	Everything Is Tuberculosis: non-fiction, YA borrowed from the author
+OL27853003W	Literary Fiction	Big Swiss: no subjects
+OL35714854W	Contemporary Fiction,Romantic Comedy	Good Material: no subjects
+OL24205143W	Literary Fiction,Horror	Nightbitch: no subjects
+OL27846746W	Technology & Computing,History,Economics	Chip War: no subjects
+OL37586804W	Literary Fiction,Spy & Espionage	Creation Lake: no subjects
+OL27813990W	Mythic Retellings,Historical Fiction	Clytemnestra: no subjects
+OL24520616W	Crime Fiction,Satire	How to Kill Your Family: no subjects
+OL37571846W	Mystery,Cozy Mystery	How to Solve Your Own Murder: no subjects
+OL42415680W	Politics,Economics	Abundance (Klein, Thompson): no subjects
+OL25813658W	Self-Help	Manifest: no subjects
+OL37474416W	Self-Help,Productivity & Habits	Dopamine Detox: no subjects
+OL24327739W	Contemporary Romance	Save Me (Mona Kasten): no subjects
+OL26515194W	YA Fiction,Mystery	The Final Gambit: no subjects (book 3 of The Inheritance Games)
+OL29046939W	YA Fiction,Mystery	The Brothers Hawthorne: no subjects
+OL42427464W	YA Fiction,Mystery	Glorious Rivals: no subjects
+#switch stories_wide_fixed
+OL41078W	Horror,Classics	The Fall of the House of Usher: one tale; stories_wide_fixed would add Short Story Collections
+OL17793648W	Horror,Science Fiction	The Silver Eyes: a novel; stories_wide_fixed would add Short Story Collections
+# Novels and a comic strip book that stories_wide_fixed tags Short Story Collections (integrated2/CHECK-fields.md); the genres are those they had before.
+OL17761452W	Classics,Historical Fiction	Little Men: a novel; source: en.wikipedia.org/wiki/Little_Men
+OL1905263W	Literary Fiction,Romance,Political Fiction	Eva Luna: a novel (the stories are The Stories of Eva Luna); source: en.wikipedia.org/wiki/Eva_Luna
+OL4672081W	Biographical Fiction,Campus Novel,Women's Fiction	Une si longue lettre: a novel in letters; source: en.wikipedia.org/wiki/So_Long_a_Letter
+OL1948395W	Classics	First Term at Malory Towers: a school novel; source: en.wikipedia.org/wiki/First_Term_at_Malory_Towers
+OL457172W	Fantasy,Action & Adventure,Humorous Fiction	Haroun and the Sea of Stories: a novel; source: en.wikipedia.org/wiki/Haroun_and_the_Sea_of_Stories
+OL20112808W	Humorous Fiction	Big Nate: Payback Time!: a book of comic strips; source: simonandschuster.com/books/Big-Nate-Payback-Time!/Lincoln-Peirce/Big-Nate/9781449497743

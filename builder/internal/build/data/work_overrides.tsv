@@ -1,0 +1,201 @@
+# Fix round 3: per-work overrides for well-known books the dump cannot settle (see internal/build/overrides.go).
+# kind: same = merge key into target (one book); translation = same, and the title becomes title_fr/title_en; year = first-published year; title = display title (put it before a merge into the same work); keep = a one-volume classic that the omnibus rules would drop stays a book of its own, shown under the value (internal/build/keep.go; needs a reason and "source:").
+# key and target: OL work key or BnF ark. Years are the well-known first publication years (hand-entered); one record in the dump is misdated.
+# kind	key	value	why
+translation	OL28945447W	OL5819962W	L'été où je suis devenue jolie = The Summer I Turned Pretty (Jenny Han)
+translation	OL44900086W	OL42398337W	Le cerveau idéologique = The Ideological Brain (Leor Zmigrod)
+translation	ark:/12148/cb452681499	OL20054195W	Silence radio = Radio Silence (Alice Oseman)
+same	OL46075894W	OL28959223W	Heartstopper Tome 5 = Heartstopper, Volume Five
+same	OL24745356W	OL1968368W	Las 48 leyes del poder = The 48 Laws of Power
+same	OL34756485W	OL1968368W	Las 48 leyes del poder = The 48 Laws of Power
+translation	OL24140275W	OL13351631W	L'élégance du hérisson = The Elegance of the Hedgehog (Muriel Barbery)
+same	OL20100940W	OL4093302W	Goodnight Mister Tom = Good Night, Mr. Tom (Michelle Magorian)
+same	OL15040856W	OL69630W	A Little Princess (Burnett) credited to its editor Bob Blaisdell
+same	OL10619574W	OL15389946W	Schindler's Ark = Schindler's List (Thomas Keneally)
+title	OL5730768W	Confessions of a Shopaholic	the record has the title of a three-book set but is the first book
+same	OL16323923W	OL5730768W	Confessions of a Shopaholic, second record
+year	OL13351631W	2006	L'élégance du hérisson, Gallimard 2006
+year	OL450063W	1818	Frankenstein: 1816 is the year it was begun
+year	OL46917W	1987	Sphere
+year	OL20288803W	2015	Winter (Marissa Meyer)
+year	OL471784W	1929	The Seven Dials Mystery
+year	OL27471W	2007	The Children of Húrin
+year	OL41059W	1843	The Tell-Tale Heart
+year	OL41068W	1843	The Black Cat (Poe)
+year	OL41050W	1842	The Masque of the Red Death
+year	OL5278311W	1924	The Most Dangerous Game (Connell)
+year	OL1253285W	1905	The Scarlet Pimpernel (novel)
+year	OL99499W	1902	Five Children and It
+year	OL1737320W	1967	I Have No Mouth and I Must Scream
+year	OL5277971W	1964	Harriet the Spy
+year	OL2918736W	1962	King Rat (Clavell)
+year	OL263299W	1997	Sole Survivor (Koontz)
+year	OL3906336W	1958	The King Must Die
+year	OL116336W	1957	A Death in the Family (Agee)
+year	OL20029949W	2016	Who Rules the World?
+year	OL3378545W	1966	The Proud Tower
+year	OL1161314W	1939	Le mur (Sartre)
+year	OL64461W	1936	Eyeless in Gaza
+year	OL1089297W	1532	The Prince: first printed 1532 (written 1513)
+# A line "#switch <rule>" ties the rows below it to a rule of -rules; the rows above count always.
+#switch keep_list
+# Round 5: volumes printed as ONE book under their own name for decades and read as one. Other sets wait for the owner (research/round5/rules/*/owner-cases.tsv).
+keep	OL878774W	The Forsyte Saga	owner's decision (round 5): one volume since 1922; source: en.wikipedia.org/wiki/The_Forsyte_Saga
+keep	OL46390W	The Foundation Trilogy	owner's decision (round 5): "known as The Foundation Trilogy for nearly thirty years"; source: en.wikipedia.org/wiki/Foundation_(novel_series)
+keep	OL98574W	Old New York	Edith Wharton's 1924 collection of four novellas, one volume since 1964; source: en.wikipedia.org/wiki/Old_New_York_(novellas)
+keep	OL14993522W	Bulfinch's Mythology	one book since the 19th century, more than 100 editions; source: en.wikipedia.org/wiki/Bulfinch%27s_Mythology
+#switch hand_years
+# Round 5: books of the top 1,000 whose year was wrong. Year = the first book edition, not a magazine serial. Each read on English Wikipedia on 2026-12-23.
+year	OL21177W	1847	Wuthering Heights; was 1846; source: en.wikipedia.org/wiki/Wuthering_Heights
+year	OL29983W	1868	Little Women; was 1867; source: en.wikipedia.org/wiki/Little_Women
+year	OL66513W	1815	Emma: December 1815, title page 1816; was 1800; source: en.wikipedia.org/wiki/Emma_(novel)
+year	OL24034W	1883	Treasure Island: serial 1881-82, book 1883; was 1880; source: en.wikipedia.org/wiki/Treasure_Island
+year	OL53908W	1884	The Adventures of Huckleberry Finn: United Kingdom December 1884; was 1876; source: en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn
+year	OL8193465W	1859	A Tale of Two Cities; was 1832; source: en.wikipedia.org/wiki/A_Tale_of_Two_Cities
+year	OL503666W	1605	Don Quixote: first part; was 1600; source: en.wikipedia.org/wiki/Don_Quixote
+year	OL53919W	1876	The Adventures of Tom Sawyer; was 1875; source: en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+year	OL679358W	2002	Coraline; was 2001; source: en.wikipedia.org/wiki/Coraline
+year	OL24156W	1886	The Strange Case of Dr. Jekyll and Mr. Hyde; was 1880; source: en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde
+year	OL114967W	1906	The Jungle: serial 1905, book 1906; was 1905; source: en.wikipedia.org/wiki/The_Jungle
+year	OL276798W	1961	Catch-22; was 1955; source: en.wikipedia.org/wiki/Catch-22
+year	OL98174W	1886	Beyond Good and Evil; was 1885; source: en.wikipedia.org/wiki/Beyond_Good_and_Evil
+year	OL52456W	1808	Faust: Part One; was 1800; source: en.wikipedia.org/wiki/Faust,_Part_One
+year	OL262477W	1905	The Return of Sherlock Holmes: magazine 1903-1904, book 1905; was 1903; source: en.wikipedia.org/wiki/The_Return_of_Sherlock_Holmes
+year	OL17837119W	2018	12 Rules for Life; was 2015; source: en.wikipedia.org/wiki/12_Rules_for_Life
+year	OL1099513W	1864	Voyage au Centre de la Terre: 1867 is the enlarged edition; was 1867; source: en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth
+year	OL15202030W	1831	Notre Dame de Paris; was 1830; source: en.wikipedia.org/wiki/The_Hunchback_of_Notre-Dame
+year	OL152161W	1852	Uncle Tom's Cabin: serial 1851, book 1852; was 1850; source: en.wikipedia.org/wiki/Uncle_Tom's_Cabin
+year	OL7966118W	1947	The Pearl: magazine 1945, book 1947; was 1945; source: en.wikipedia.org/wiki/The_Pearl_(novella)
+year	OL17878702W	2017	Origin; was 2014; source: en.wikipedia.org/wiki/Origin_(Brown_novel)
+year	OL17448W	1885	King Solomon's Mines; was 1876; source: en.wikipedia.org/wiki/King_Solomon's_Mines
+year	OL26460746W	1902	The Tale of Peter Rabbit: private printing 1901, trade edition 1902; was 1900; source: en.wikipedia.org/wiki/The_Tale_of_Peter_Rabbit
+year	OL476641W	1926	Winnie-the-Pooh; was 1925; source: en.wikipedia.org/wiki/Winnie-the-Pooh_(book)
+year	OL77958W	1826	The Last of the Mohicans; was 1800; source: en.wikipedia.org/wiki/The_Last_of_the_Mohicans
+year	OL1966485W	2006	The God Delusion; was 2001; source: en.wikipedia.org/wiki/The_God_Delusion
+year	OL15155002W	1843	The Ugly Duckling; was 1852; source: en.wikipedia.org/wiki/The_Ugly_Duckling
+year	OL1992167W	1958	Breakfast at Tiffany's; was 1956; source: en.wikipedia.org/wiki/Breakfast_at_Tiffany's_(novella)
+year	OL17415W	1953	Childhood’s End; was 1952; source: en.wikipedia.org/wiki/Childhood's_End
+year	OL2775807W	1913	Pollyanna; was 1912; source: en.wikipedia.org/wiki/Pollyanna
+year	OL15474046W	2010	Just Kids; was 2006; source: en.wikipedia.org/wiki/Just_Kids
+year	OL47181W	1960	The Rise and Fall of the Third Reich; was 1959; source: en.wikipedia.org/wiki/The_Rise_and_Fall_of_the_Third_Reich
+year	OL863808W	1819	Ivanhoe; was 1800; source: en.wikipedia.org/wiki/Ivanhoe
+year	OL76827W	1776	The Wealth of Nations; was 1743; source: en.wikipedia.org/wiki/The_Wealth_of_Nations
+year	OL1980945W	1939	Madeleine; was 1954; source: en.wikipedia.org/wiki/Madeline_(book)
+year	OL46390W	1953	The Foundation Trilogy: the third part came out in 1953 (parts 1951-1953); was 1950 by one misdated record; source: en.wikipedia.org/wiki/Foundation_(novel_series)
+# The next three go with year_dates2,year_second, which would move them one year late.
+year	OL151406W	1871	Through the Looking-Glass: December 1871, title page 1872; source: en.wikipedia.org/wiki/Through_the_Looking-Glass
+year	OL262463W	1893	The Memoirs of Sherlock Holmes: late 1893, dated 1894; source: en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes
+year	OL16803752W	2012	Eleanor & Park: Orion, April 2012; American edition 2013; source: en.wikipedia.org/wiki/Eleanor_%26_Park
+# Round 5: books for private readers that the textbook rule took (publisher and signs of a textbook)
+#switch textbook_fixed
+not_textbook	OL266290W	Options as a Strategic Investment	written for investors who know the listed options market (McMillan); source: penguinrandomhouse.com/books/310812
+not_textbook	OL2644184W	Technical Analysis Explained	"the successful investor's guide to spotting investment trends and turning points" (Pring); source: archive.org/details/technicalanalysi00prin
+not_textbook	OL3162177W	Asserting Yourself	self-help, "a practical guide for positive change" (Bower); source: biblio.com/book/asserting-yourself-practical-guide-positive-change/d/1772421092
+not_textbook	OL2704105W	Who Rules America?	a best-seller of 1967 for general readers (Domhoff); source: en.wikipedia.org/wiki/Who_Rules_America
+# Course books of programming that the rule textbook_two kept by hand. Since the decision that all textbooks go they are kept only where that older rule runs.
+#switch textbook_two+textbook_fixed
+not_textbook	OL53184W	The C++ programming language	written for working programmers (Stroustrup); source: stroustrup.com/4th.html
+not_textbook	OL15828509W	Thinking in Java	a programming book, mostly read for self-study (Eckel); source: goodreads.com/book/show/71672
+not_textbook	OL1836494W	C++ Primer	tutorial and reference for programmers (Lippman); source: informit.com/store/c-plus-plus-primer-9780321714114
+# Books that textbook_wide takes for textbooks and that are none, found by reading its drops.
+#switch textbook_guarded
+not_textbook	OL4774036W	Option Volatility & Pricing	for option traders (Natenberg); source: openlibrary.org/works/OL4774036W (description)
+not_textbook	OL1995295W	How to Read a Financial Report	a best-selling guide "for anyone who works with financial reports" (Tracy); source: openlibrary.org/works/OL1995295W (description)
+not_textbook	OL3234796W	Say It With Charts	a guide to making charts for presentations (Zelazny); source: openlibrary.org/works/OL3234796W (description)
+not_textbook	OL6563302W	Industrial Accident Prevention	the author's research into industrial accidents, for safety engineers (Heinrich); source: openlibrary.org/works/OL6563302W (description)
+not_textbook	OL720124W	C++: The Complete Reference	a reference to the language and its library (Schildt); source: openlibrary.org/works/OL720124W (description)
+not_textbook	OL3474043W	Team Building	practical suggestions "for any manager" (Dyer); source: openlibrary.org/works/OL3474043W (description)
+not_textbook	OL2705899W	Advanced Programming in the UNIX Environment	for working programmers (Stevens); source: en.wikipedia.org/wiki/Advanced_Programming_in_the_Unix_Environment
+not_textbook	OL16641840W	A Taxonomy for Learning, Teaching, and Assessing	the scholarly revision of Bloom's taxonomy (Anderson, Krathwohl); source: en.wikipedia.org/wiki/Bloom%27s_taxonomy
+not_textbook	OL257263W	The Art of Computer Programming	a multi-volume monograph (Knuth), a scholarly classic; source: en.wikipedia.org/wiki/The_Art_of_Computer_Programming
+not_textbook	OL2722401W	A history of graphic design	the first full history of the field, "for students and professionals" (Meggs); source: wiley-vch.de/en/areas-interest/art-culture/meggs-39-history-of-graphic-design-978-1-119-74329-3
+not_textbook	OL4717297W	The Virtuous Woman	a novel (Zaynab Alkali); source: en.wikipedia.org/wiki/Zaynab_Alkali
+# Round 5: copies that copies_title let back in and that are no book of their own
+#switch drop_list
+drop	OL27909380W	copycat	Understanding the Psychology of Money (Hardy L. Leslie): "the Story about Psychology of Money", 51 pages, independently published; source: the edition record only, no page about it was found elsewhere
+drop	OL24273217W	textbook	Campbell biologie: French edition of the textbook Campbell Biology; source: pearson.fr/fr/book/?GCOI=27440100415640
+drop	OL16699665W	textbook	Campbell Biology in Focus: textbook for introductory college courses; source: pearson.com/en-us/subject-catalog/p/campbell-biology-in-focus/P200000006958
+drop	ark:/12148/cb48557822p	copycat	Expériences de la nature: exam guides on the 2025-26 set theme of the scientific classes préparatoires; source: education.gouv.fr/bo/2025/Hebdo23/MENS2514209A
+# Round 5: books ranked 1,000 to 10,000 whose year year_dates2,year_second made wrong or moved further away (integrated2/CHECK-fields.md).
+# Same rule as above: the first book edition. Checked on 2026-12-23 in the sources named. Left out because sources differ: La tregua (1960 or 1961), Guerrilla Warfare
+# (1960 or 1961), The Dream of the Red Chamber (1791 or 1792), To Build a Fire (1902 or 1908), Le roman du masque de fer and Shakespeare's Complete Works (no year for this book).
+#switch hand_years
+year	OL16800608W	2012	Wool: the five stories (2011-12) as one book, January 2012; was 2013; source: en.wikipedia.org/wiki/Hugh_Howey, goodreads.com/work/editions/18979356
+year	OL453684W	1999	The Fifth Elephant; was 2000; source: en.wikipedia.org/wiki/The_Fifth_Elephant, wikidata.org/wiki/Q1198641
+year	OL8475913W	2005	Still Life (Louise Penny); was 2006; source: en.wikipedia.org/wiki/Still_Life_(Penny_novel), wikidata.org/wiki/Q30668126
+year	OL17616104W	2016	Talons of Power: 27 December 2016; was 2017; source: en.wikipedia.org/wiki/Wings_of_Fire_(novel_series), wikidata.org/wiki/Q126487964, bookroo.com/books/talons-of-power
+year	OL17870579W	2017	The Order of Time: Italian original (L'ordine del tempo); was 2018; source: en.wikipedia.org/wiki/The_Order_of_Time_(book), wikidata.org/wiki/Q56290576
+year	OL24345557W	2020	The Happiest Man on Earth: Australia, 28 July 2020; was 2021; source: readings.com.au/products/32836563/the-happiest-man-on-earth, panmacmillan.com.au/9781760980085
+year	OL26131W	1796	Poems (Coleridge): first edition 1796 as Poems on Various Subjects, second 1797 as Poems; was 1797; source: en.wikipedia.org/wiki/Poems_on_Various_Subjects, jacksonbibliography.library.utoronto.ca/book/details/poems-on-various-subjects/15248
+year	OL14868619W	1844	The Chimes: December 1844, title page 1845; was 1845; source: en.wikipedia.org/wiki/The_Chimes, wikidata.org/wiki/Q3828573
+year	OL863587W	1817	Rob Roy: 30 December 1817, title page 1818; was 1818; source: en.wikipedia.org/wiki/Rob_Roy_(novel), wikidata.org/wiki/Q2156104
+year	OL554747W	2000	Krondor: Tear of the Gods: 20 November 2000; was 2001; source: en.wikipedia.org/wiki/Krondor:_Tear_of_the_Gods, wikidata.org/wiki/Q3199911
+year	OL16894032W	1869	Good Wives: second volume of Little Women, April 1869; was 1890; source: en.wikipedia.org/wiki/Little_Women, wikidata.org/wiki/Q3222372
+year	OL166970W	1862	The House of the Dead: journal 1860-62, first complete book 1862; was 1911; source: en.wikipedia.org/wiki/The_House_of_the_Dead_(novel), wikidata.org/wiki/Q1161171
+year	OL15406011W	1812	The Swiss Family Robinson: first volume, Zurich 1812; was 1828; source: en.wikipedia.org/wiki/The_Swiss_Family_Robinson, wikidata.org/wiki/Q665715
+year	OL893802W	1869	L'Éducation sentimentale; was 1903; source: en.wikipedia.org/wiki/Sentimental_Education, wikidata.org/wiki/Q1212285
+year	OL361246W	1623	Henry VIII: first printed in the First Folio (performed 1613); was 1732; source: en.wikipedia.org/wiki/Henry_VIII_(play), wikidata.org/wiki/Q672059
+year	OL15049616W	1844	The Snow Queen: 21 December 1844; was 1968; source: en.wikipedia.org/wiki/The_Snow_Queen, wikidata.org/wiki/Q11880
+year	OL1521803W	1899	The Story of Little Black Sambo; was 1905; source: en.wikipedia.org/wiki/The_Story_of_Little_Black_Sambo, wikidata.org/wiki/Q3275725
+year	OL573192W	1894	Pan (Hamsun); was 1910; source: nobelprize.org/prizes/literature/1920/hamsun/bibliography, bokselskap.no (text of the first edition)
+year	OL62189W	1841	Self-Reliance; was 1901; source: en.wikipedia.org/wiki/Self-Reliance, wikidata.org/wiki/Q7447995
+year	OL846513W	1888	The Maias; was 1912; source: en.wikipedia.org/wiki/Os_Maias, wikidata.org/wiki/Q3057582
+# Round 5: what is left of a dropped textbook (Kotler, Marketing Management) and is no book: time-limited access to the online edition
+#switch drop_list
+drop	OL39666617W	nonbook	Marketing Management, Global Edition 5Yr Subscription (Kotler, Keller): online access for five years, no pages; source: eu.pearson.com/marketing-management-global-edition-5yr-subscription/9781292473215 (found by search; the page itself did not open)
+drop	OL39662236W	nonbook	Marketing Management, Global Edition 180 Days Subscription (Kotler, Keller): online access for 180 days, no pages; source: eu.pearson.com/marketing-management-global-edition-180-days-subscription/9781292472775
+# Round 5: books that the owner rules lang_b and study_b take and that stay (research/round5/NEXT.md, 2026-12-23, 12:30). exempt = that one rule skips the record,
+# value language or study; isbn = when the record that holds it leaves as a study book, the ISBN goes to the work it is an edition of (internal/build/exempt.go).
+#switch exempt_list
+exempt	OL25373588W	study	Iliad: the poem itself in Barry B. Powell's translation (Oxford), not a book about it; source: powells.com/book/iliad-9780199326105, catalog.lib.msu.edu/Record/folio.in00005234482
+exempt	OL17400539W	study	King Richard III: the play itself, New Cambridge Shakespeare, edited by Janis Lull; source: cambridge.org/core/books/king-richard-iii/A4E8378E65256743D9C4F2976530F6AE
+exempt	OL21160639W	study	King Richard III: the full play with notes, Cambridge School Shakespeare; source: assets.cambridge.org/97811084/56067/excerpt/9781108456067_excerpt.pdf
+exempt	OL8764514W	study	King Henry the Eighth: the play itself in Rolfe's annotated edition; source: catalog.hathitrust.org/Record/100231020
+exempt	OL1063658W	study	L'intervention: a one-act comedy by Victor Hugo himself; source: gallimard-jeunesse.fr/9782070647040/l-intervention.html
+exempt	OL4281030W	study	The American Henry James (Quentin Anderson): about the author's whole work, not one book; source: bu.edu/partisanreview/books/PR1957V24N2 (review, pages 282-289)
+exempt	OL14942421W	study	Oscar Wilde (Harold Bloom, Bloom's Major Dramatists): about an author, not one work; source: libcat.library.tamu.edu/Record/in00002477936
+exempt	OL2964090W	study	The Case of Peter Pan, or The Impossibility of Children's Fiction (Jacqueline Rose): about children's fiction as a whole; source: pennpress.org/9780812214352/the-case-of-peter-pan-or-the-impossibility-of-childrens-fiction
+exempt	OL26414072W	study	The Story of Charlotte's Web (Michael Sims): a biography of E. B. White for general readers; source: npr.org/2011/07/05/137452030/how-e-b-white-spun-charlottes-web, www2.publishersweekly.com/9780802777546
+exempt	OL21351591W	study	In Search of The Color Purple (Salamishah Tillet): memoir and cultural history for general readers; source: publishersweekly.com/9781419735301, ci.nii.ac.jp/ncid/BC03714136
+exempt	OL2686990W	study	Frankenstein: A Cultural History (Susan Tyler Hitchcock): the story's life in film, theatre and debate, for general readers; source: publishersweekly.com/9780393061444
+isbn	9781472518385	OL9170454W	Hamlet, Arden Shakespeare, revised edition 2016, paperback: the play itself; Open Library files it under OL21112707W with books about it; source: toppingbooks.co.uk/books/william-shakespeare/hamlet/9781472518385
+isbn	9781472518392	OL9170454W	Hamlet, Arden Shakespeare, revised edition 2016, another binding of the same edition; source: catalog.lib.ecu.edu/catalog/5888177
+exempt	OL5738777W	language	Speak English Like an American (Amy Gillett): idioms for people who already speak English; source: lccn.loc.gov/2004102958
+exempt	OL5738775W	language	Speak English Like an American for Native Chinese Speakers: the same book for Chinese readers (not in the trial data); source: the edition record (9789574451364, "Learn the Idioms & Expressions You Need")
+exempt	OL19640223W	language	Merriam-Webster's Easy Learning Complete French: grammar, verb tables and vocabulary, a reference; source: barnesandnoble.com/w/merriam-websters-easy-learning-complete-french-merriam-webster-inc/1102123496
+exempt	OL17549863W	language	Practice Makes Perfect French Problem Solver (Annie Heminway): help with points of grammar, no course; source: mheducation.com/highered/mhp/product/practice-makes-perfect-french-problem-solver.html
+exempt	OL37720778W	language	A Primer of French Verse for Upper Forms (Frederic Spencer): an anthology of poems; source: catalogue.bnf.fr/ark:/12148/cb31392746m
+exempt	OL39819778W	language	Aprenda Ingles! Learn Spanish! La letra escarlata: Hawthorne's novel in two languages; source: everand.com/book/193910301
+exempt	OL6974199W	language	How to Learn French in Canada (Victor E. Graham): a guide to where and how to learn; source: lccn.loc.gov/65008576
+# The French Problem Solver would also go as a textbook (publisher and subject), so it needs this row too.
+#switch textbook_guarded
+not_textbook	OL17549863W	Practice Makes Perfect French Problem Solver	grammar help for people who learn by themselves (Heminway); source: mheducation.com/highered/mhp/product/practice-makes-perfect-french-problem-solver.html
+# Books that CHECK-data.md (round5/integrated4) found among the textbook drops and that are none.
+#switch textbook_guarded
+not_textbook	OL34097242W	The Choice	the novel by Nora Roberts (The Dragon Heart Legacy 3), taken for a record of Russell Roberts's textbook; source: publishersweekly.com/9781250272720
+not_textbook	OL2643689W	Conversationally Speaking	self-help on conversation skills (Garner); source: readings.com.au/product/9781565656291/9781565656291
+not_textbook	OL17628850W	Organizational Culture and Leadership	"the classic reference for managers and students" (Schein), a scholarly and practical book, not written for a course; source: wiley-vch.de/en/areas-interest/finance-economics-law/organizational-culture-and-leadership-978-1-119-21204-1
+not_textbook	OL1813842W	Stocks for the Long Run	an investment guide (Siegel); source: openlibrary.org/works/OL1813842W (description)
+not_textbook	OL1248541W	Fifty Challenging Problems in Probability	a collection of puzzles (Mosteller); source: openlibrary.org/works/OL1248541W (description)
+not_textbook	OL2695115W	Left Brain, Right Brain	a survey of brain research, "jargon-free" and for readers without prior knowledge (Springer, Deutsch); source: wholesale.awesomebooks.com/book/9780716720003/left-brain-right-brain
+not_textbook	OL282280W	Financial Shenanigans	how investors find accounting tricks (Schilit); source: openlibrary.org/works/OL282280W (description)
+not_textbook	OL3171890W	Africana Womanism	the book in which the author sets out her theory (Hudson-Weems); source: routledge.com/Africana-Womanism-Reclaiming-Ourselves/HudsonWeems/p/book/9781032533599
+not_textbook	OL19502645W	Gray's Anatomy	a reference book on anatomy, here the modern edition (Standring); source: en.wikipedia.org/wiki/Gray%27s_Anatomy
+not_textbook	OL1943980W	The Puritan Dilemma	a biography of John Winthrop (Morgan); source: libcat.library.tamu.edu/Record/in00002785042
+not_textbook	OL1867115W	Davis's Drug Guide for Nurses	a drug reference in alphabetical entries; source: unboundmedicine.com/washingtonmanual/view/Davis-Drug-Guide/110089/all/How_to_Use_Davis's_Drug_Guide_For_Nurses
+not_textbook	OL1182888W	Tables of Physical and Chemical Constants	a scientific reference work (Kaye and Laby); source: en.wikipedia.org/wiki/Kaye_and_Laby
+not_textbook	OL13420053W	How to Think Straight About Psychology	how to judge claims about psychology in the media (Stanovich); also used in courses, put back by the coordinator's decision in round5/NEXT.md; source: pearson.com/en-au/subject-catalog/p/how-to-think-straight-about-psychology/P200000003081/9780137505623
+not_textbook	OL6341991W	Method of Organ Playing	a music method, the group that stays (Gleason); source: symposium.music.org/index.php/37/item/3161-method-of-organ-playing-by-harold-gleason
+not_textbook	OL1900671W	Technical Analysis	for traders (Schwager on Futures); source: powells.com/book/schwager-on-futures-technical-analysis-9780471020516
+not_textbook	OL18698364W	Persuasion	self-help on influencing people (Borg); source: pearson.com/en-gb/subject-catalog/p/persuasion-the-art-of-influencing/P200000003780
+not_textbook	OL42402102W	Textbook Defense	fiction from the romance publisher Dreamspinner Press, dropped for the word in its title; source: the edition record only (openlibrary.org/works/OL42402102W), no page about it was found elsewhere
+# A bundle of three textbooks that was left behind when The C Programming Language went.
+#switch drop_list
+drop	OL29344351W	textbook	"Data and Computer Communications" with "Operating Systems" and "C Programming Language": a bundle of three textbooks; source: the edition record only (Pearson 2004, 9780582849976)
+# A guide to one work, a diary: out of reach of study_b, which reads novels, plays and poems. Counted under copycat.
+drop	OL5814930W	copycat	Reading the Diary of Anne Frank (Neil Heims): a guide for pupils to one book, in the series The Engaged Reader (Chelsea House); decision in round5/NEXT.md; source: bookwire.com/book/AUS/Reading-the-Diary-of-Anne-Frank-9780791088296-Neil-Heims-12093170
+# Books that the groups of drops_guarded take and that stay: value group (internal/build/exempt.go).
+#switch exempt_list
+exempt	OL227089W	group	Papineau (Alfred Duclos DeCelles): a biography, known here only from microforms; source: onlinebooks.library.upenn.edu/webbin/who/DeCelles%2c%20Alfred%20D%2e%20%28Alfred%20Duclos%29%2c%201843%2d1925
+exempt	OL36602675W	group	Remarks on Bentham's Philosophy (John Stuart Mill): his essay of 1833, reprinted by GRIN, no student paper; source: plaza.umin.ac.jp/kodama/ethics/wordbook/remarks.html
+exempt	OL17732W	group	The Holy Bible (4,907 editions): the one plain Bible record that stays; source: openlibrary.org/works/OL17732W, decision in round5/NEXT.md

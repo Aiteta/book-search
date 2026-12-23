@@ -1,0 +1,16 @@
+source	by	value	file
+ol	q	the emperor of gladness vuong	2975b23a245de619.json
+bnf	query	bib.anywhere all "the emperor of gladness vuong"	5373f1d9bf73cbb1.xml
+ol	q	la petite bonne pichat	8ffcabed88912c4a.json
+bnf	query	bib.anywhere all "la petite bonne pichat"	0e15fd3b397c7118.xml
+bnf	query	bib.anywhere all "kafka on the shore murakami"	fdeddcfd3283b025.xml
+bnf	query	bib.anywhere all "john proctor is the villain belflower"	07f5afc532f738d7.xml
+ol	q	john proctor is the villain belflower	a0f5ebd3af3bf7ab.json
+ol	q	isbn:9782348090783	25648687a136656d.json
+bnf	query	bib.isbn all "9782348090783"	35d0e27bccd918a5.xml
+ol	path	/books/OL62385347M.json	fa4fb5e36d90de12.json
+ol	q	kafka on the shore murakami	a649ea64c0d57277.json
+bnf	query	bib.isbn all "9781645243366"	bcaf60ed4fe18c02.xml
+ol	q	isbn:9781645243366	868a1d816b10f849.json
+ol	q	isbn:9781506287300	372c7ae9d035ef8d.json
+ol	path	/books/OL46569347M.json	8dee107f163e5951.json

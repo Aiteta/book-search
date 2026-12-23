@@ -1,0 +1,67 @@
+subject	n	kind	target	confidence	note
+romance literature	799	ignore		high	LCSH: literature in the Romance languages (French, Spanish...), not literary criticism; seen on La Place, Civilizations
+dystopia		genre	Dystopian	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+dystopia		form	novel	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+novels		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+fantasy romance		genre	Romantasy	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+fantasy romance		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+science fantasy		genre	Fantasy	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+science fantasy		genre	Science Fiction	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+science fantasy		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+light novel		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+french detective and mystery stories		genre	Mystery	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+french detective and mystery stories		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+crime & mystery		genre	Mystery	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+crime & mystery		genre	Crime Fiction	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+crime & mystery		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+mystery/suspense		genre	Mystery	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+mystery/suspense		genre	Thriller	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+mystery/suspense		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq graphic novels		form	graphic	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq graphic novels		genre	Graphic Novels	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq graphic novels		genre	LGBTQ+ Fiction	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+romans graphiques		form	graphic	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+romans graphiques		genre	Graphic Novels	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+bandes dessine es		form	graphic	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+bandes dessine es		genre	Bande dessinée	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+comic books		form	graphic	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+comic books		genre	Graphic Novels	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+comic		form	graphic	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+comic		genre	Graphic Novels	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq science fiction & fantasy		genre	LGBTQ+ Fiction	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq science fiction & fantasy		genre	Science Fiction	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq science fiction & fantasy		genre	Fantasy	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq science fiction & fantasy		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq short stories		form	short-stories	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq short stories		genre	Short Story Collections	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq short stories		genre	LGBTQ+ Fiction	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq poetry		form	poetry	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+lgbtq poetry		genre	Poetry	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+horror & ghost stories		genre	Horror	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+horror & ghost stories		genre	Ghost Stories	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+horror & ghost stories		form	novel	medium	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+autobiographical fiction		genre	Autofiction	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+autobiographical fiction		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+young adult literature		audience	ya	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+high fantasy		genre	Epic Fantasy	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+high fantasy		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+fantasy literature		genre	Fantasy	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+fantasy literature		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+fantastic fiction		genre	Fantasy	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+fantastic fiction		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+théâtre (genre littéraire)		form	drama	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+théâtre (genre littéraire)		genre	Plays	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+short stories (single author)		form	short-stories	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+short stories (single author)		genre	Short Story Collections	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+english humorous stories		genre	Humorous Fiction	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+english humorous stories		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+children's fantasy fiction		audience	children	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+children's fantasy fiction		genre	Children's Fantasy & Adventure	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+children's fantasy fiction		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+autobiographies		genre	Autobiography	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+english historical fiction		genre	Historical Fiction	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+english historical fiction		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+american adventure stories		genre	Action & Adventure	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+american adventure stories		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+english adventure stories		genre	Action & Adventure	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings
+english adventure stories		form	novel	high	added in scoring round: common in the top 1M, beyond the first 6,000 strings

@@ -1,0 +1,21 @@
+# Built programs
+/olsearch
+/olq
+/olbuild
+/ingest-fr
+/textsigns
+/goldengate
+/yearlab
+/builder/olbuild
+# Book files, dumps and scratch folders: large, and under their own licence
+*.db
+*.db-shm
+*.db-wal
+*.db.gz
+/dumps/
+/work/
+/out/
+checks.local.tsv
+.DS_Store
+go.work
+go.work.sum
