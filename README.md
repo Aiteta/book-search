@@ -19,17 +19,33 @@ Written in Go, with one direct dependency ([`modernc.org/sqlite`](https://pkg.go
 English and French books, chosen by how much they are read. Each has a title, authors, the year it first came
 out, a typical page count, a cover link, genres and its ISBNs. Built from the dumps of 2026-11-30:
 
-| File | Size | Zipped | Books | ISBNs |
-| --- | ---: | ---: | ---: | ---: |
-| 64 MB | 63 MB | 36 MB | 177,573 | 629,938 |
-| 256 MB (the usual choice) | 252 MB | 138 MB | 714,513 | 3,690,666 |
-| 1 GB | 977 MB | 522 MB | 3,649,448 | 9,693,892 |
+| File | Size | Zipped | Books | ISBNs | Server memory, about |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 64 MB | 63 MB | 36 MB | 177,573 | 629,938 | 70 MB |
+| 256 MB (the usual choice) | 252 MB | 138 MB | 714,513 | 3,690,666 | 155 MB |
+| 1 GB | 977 MB | 522 MB | 3,649,448 | 9,693,892 | 400 MB |
 
 The data is good, not perfect. First years in particular are often a year off, and some books have no page
-count or cover. Let people correct what a search fills in.
+count or cover. The 1 GB file finds more rare books, but also more odd and duplicate records. Let people correct
+what a search fills in.
 
-**There is no ready-made file to download yet.** For now you build it yourself: see
-[`builder/README.md`](builder/README.md). That takes about 45 GB of disk and 50 GB of memory.
+## Download a file
+
+Get one from the [releases page](https://github.com/Aiteta/book-search/releases), or in a terminal:
+
+```sh
+curl -LO https://github.com/Aiteta/book-search/releases/download/v0.1.0/openlibrary-2026-11-30-256mb.db.gz
+curl -LO https://github.com/Aiteta/book-search/releases/download/v0.1.0/SHA256SUMS-2026-11-30
+shasum -a 256 -c --ignore-missing SHA256SUMS-2026-11-30
+gunzip openlibrary-2026-11-30-256mb.db.gz
+mv openlibrary-2026-11-30-256mb.db openlibrary-256mb.db
+```
+
+For the other sizes, put `64mb` or `1gb` in place of `256mb`. On Linux, `sha256sum` works in place of
+`shasum -a 256`.
+
+You can also build the files yourself: see [`builder/README.md`](builder/README.md). That takes about 45 GB of
+disk and 50 GB of memory.
 
 ## Run the search server
 

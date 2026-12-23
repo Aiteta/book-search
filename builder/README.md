@@ -107,10 +107,8 @@ Resources on a 48 GB, 18-core Mac (round-4 build, measured): stage 2.5 minutes, 
 merge 48-55 minutes, peak 31.8 GB RSS and 49.7-52.9 GB footprint (two runs), tiers 4. Fix round 3, the build now in `out/` (measured): merge 69
 minutes on a shared machine, peak 50.7 GB footprint, tiers 4; about 80 minutes for a full build (estimate).
 
-**The code is newer than the published 2026-11-30 files.** These changes were made after that build, have
-unit tests only, and take effect at the next build: the first year of *Le Comte de Monte-Cristo* (the files say
-1800), duplicate records of *Schindler's List* and *Confessions of a Shopaholic*, and the grouping of
-*Fahrenheit 451* and *Les Fleurs du mal*.
+**Known errors in the 2026-11-30 files:** some famous books still have a small duplicate record, for example
+*Schindler's List* and *Fahrenheit 451*.
 
 ## Rules
 
