@@ -96,6 +96,9 @@ func main() {
 `books.EditionIn(ctx, work.Key, "en")` picks an edition of a book in English or French (its ISBN, pages and
 cover), for a translated book whose `BestISBN` is in the original language.
 
+`books.Editions(ctx, work.Key)` lists every edition of a book (ISBN, year, language, pages and cover), and
+`books.EditionsByISBN(ctx, isbns...)` describes the ones you already have the ISBNs of.
+
 Package `web` does the online lookup, and decides when one is worth making.
 
 ## Layout

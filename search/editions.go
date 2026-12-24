@@ -29,6 +29,23 @@ func (ix *Index) Editions(ctx context.Context, key string) ([]EditionInfo, error
 	if id == 0 {
 		return nil, nil
 	}
+	return ix.editionRows(ctx, ix.isbnsOf(ctx, id))
+}
+
+// EditionsByISBN describes the editions with these ISBNs, by ISBN, leaving
+// out the ones that aren't ISBNs or that the file doesn't have.
+func (ix *Index) EditionsByISBN(ctx context.Context, isbns ...string) ([]EditionInfo, error) {
+	var nums []int64
+	for _, s := range isbns {
+		if isbn, ok := NormalizeISBN(s); ok {
+			n, _ := strconv.ParseInt(isbn, 10, 64)
+			nums = append(nums, n)
+		}
+	}
+	return ix.editionRows(ctx, nums)
+}
+
+func (ix *Index) editionRows(ctx context.Context, isbns []int64) ([]EditionInfo, error) {
 	col := func(has bool, name, none string) string {
 		if has {
 			return "coalesce(" + name + "," + none + ")"
@@ -37,7 +54,6 @@ func (ix *Index) Editions(ctx context.Context, key string) ([]EditionInfo, error
 	}
 	cols := "isbn13, coalesce(pages,0), coalesce(cover,0), " + col(ix.feat.ISBNYear, "year", "0") + ", " +
 		col(ix.feat.ISBNLang, "lang", "0") + ", " + col(ix.feat.ISBNPart, "part", "''")
-	isbns := ix.isbnsOf(ctx, id)
 	out := make([]EditionInfo, 0, len(isbns))
 	for len(isbns) > 0 {
 		n := min(len(isbns), maxEditions)

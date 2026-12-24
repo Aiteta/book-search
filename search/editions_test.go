@@ -35,6 +35,13 @@ func TestEditions(t *testing.T) {
 	if got, err := ix.Editions(context.Background(), "/works/OL99W"); got != nil || err != nil {
 		t.Errorf("an unknown work: %+v, %v", got, err)
 	}
+	got, err = ix.EditionsByISBN(context.Background(), "978-2-07-036042-0", "9780000000002", "9780307264886", "no")
+	if err != nil || len(got) != 2 || got[0].Pages != 100 || got[1].Year != 1972 {
+		t.Errorf("by ISBN: %+v, %v", got, err)
+	}
+	if got, err := ix.EditionsByISBN(context.Background()); len(got) != 0 || err != nil {
+		t.Errorf("no ISBNs: %+v, %v", got, err)
+	}
 }
 
 // An older file, without years, languages or parts, still lists them.
