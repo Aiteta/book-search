@@ -93,6 +93,9 @@ func main() {
 }
 ```
 
+`books.EditionIn(ctx, work.Key, "en")` picks an edition of a book in English or French (its ISBN, pages and
+cover), for a translated book whose `BestISBN` is in the original language.
+
 Package `web` does the online lookup, and decides when one is worth making.
 
 ## Layout

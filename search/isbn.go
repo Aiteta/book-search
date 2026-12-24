@@ -151,6 +151,89 @@ func (ix *Index) ISBN(ctx context.Context, s string) (*ISBNResult, error) {
 	return r, nil
 }
 
+// maxEditions is the most ISBNs EditionIn puts in one query.
+const maxEditions = 500
+
+// EditionIn picks one edition of a work in a language ("en" or "fr"), for a
+// member who typed the title in that language: BestISBN is often in the
+// language the book was written in. It prefers editions that give their
+// pages, then ones with a cover, then the page count closest to the work's
+// typical one (so not large print or an abridgement), then the newest.
+// Volumes of a book sold in parts are left out. It returns (nil, nil) when
+// the file has no such edition or doesn't know its editions' languages.
+func (ix *Index) EditionIn(ctx context.Context, key, lang string) (*Edition, error) {
+	mask, ok := langMask(lang)
+	id := ix.RowID(key)
+	if !ok || mask == 0 || id == 0 || !ix.feat.ISBNLang {
+		return nil, nil
+	}
+	ws, err := ix.fetch(ctx, []int64{id}, false)
+	if err != nil || len(ws) == 0 {
+		return nil, err
+	}
+	typical := ws[0].Pages
+	where := " AND coalesce(lang,0)&?<>0"
+	if ix.feat.ISBNPart {
+		where += " AND coalesce(part,'')=''"
+	}
+	type edition struct{ isbn, pages, cover, year int64 }
+	better := func(a, b edition) bool {
+		if (a.pages > 0) != (b.pages > 0) {
+			return a.pages > 0
+		}
+		if (a.cover > 0) != (b.cover > 0) {
+			return a.cover > 0
+		}
+		if typical > 0 && a.pages > 0 {
+			da, db := a.pages-int64(typical), b.pages-int64(typical)
+			if da, db = max(da, -da), max(db, -db); da != db {
+				return da < db
+			}
+		}
+		if a.year != b.year {
+			return a.year > b.year
+		}
+		return a.isbn < b.isbn
+	}
+	var best edition
+	isbns := ix.isbnsOf(ctx, id)
+	for len(isbns) > 0 {
+		n := min(len(isbns), maxEditions)
+		args := make([]any, 0, n+1)
+		for _, v := range isbns[:n] {
+			args = append(args, v)
+		}
+		isbns = isbns[n:]
+		q := "SELECT isbn13, coalesce(pages,0), coalesce(cover,0), coalesce(year,0) FROM isbn WHERE isbn13 IN (?" +
+			strings.Repeat(",?", n-1) + ")" + where
+		rows, err := ix.db.QueryContext(ctx, q, append(args, mask)...)
+		if err != nil {
+			return nil, err
+		}
+		for rows.Next() {
+			var e edition
+			if err := rows.Scan(&e.isbn, &e.pages, &e.cover, &e.year); err != nil {
+				rows.Close()
+				return nil, err
+			}
+			if best.isbn == 0 || better(e, best) {
+				best = e
+			}
+		}
+		if err := errors.Join(rows.Err(), rows.Close()); err != nil {
+			return nil, err
+		}
+	}
+	if best.isbn == 0 {
+		return nil, nil
+	}
+	r, err := ix.ISBN(ctx, strconv.FormatInt(best.isbn, 10))
+	if err != nil || r == nil {
+		return nil, err
+	}
+	return &r.Edition, nil
+}
+
 // WorkDetail is a work with its ISBN list.
 type WorkDetail struct {
 	Work

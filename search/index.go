@@ -38,6 +38,7 @@ type Features struct {
 	Themes     bool   `json:"themes"`      // tables theme(id, name) and work_theme(work, theme)
 	AuthorAlt  bool   `json:"author_alt"`  // tables work_author, author, author_alt: the ranker sees every indexed author name
 	WorkAlias  bool   `json:"work_alias"`  // table work_alias(ol, work): merged OL keys resolve to their work (round-4 spec 4.8)
+	ISBNLang   bool   `json:"isbn_lang"`   // column isbn.lang: an edition's languages (1=English, 2=French, 3=both)
 	ISBNPart   bool   `json:"isbn_part"`   // column isbn.part ("2/3", "t.2") for one book sold in parts
 	// Round-4 work columns (empty fields are omitted from answers when absent).
 	TitleLangs bool `json:"title_langs"` // columns work.title_en, work.title_fr
@@ -259,6 +260,7 @@ func (ix *Index) detect() error {
 	ic, _ := ix.columns("isbn")
 	ix.feat.EditionKey = ic["edition"]
 	ix.feat.ISBNPart = ic["part"]
+	ix.feat.ISBNLang = ic["lang"]
 	switch {
 	case wc["isbn_n"]:
 		ix.feat.ISBNCount = "column"
